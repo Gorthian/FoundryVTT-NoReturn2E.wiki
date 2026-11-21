@@ -34,7 +34,8 @@ Linux: `git clone https://github.com/Gorthian/FoundryVTT-NoReturn2E.git ~/.local
 
 Bei ZIP-Download (*Code → Download ZIP*) den entpackten Ordner `FoundryVTT-NoReturn2E-main` in `noreturn` umbenennen, bevor er nach `…\FoundryVTT\Data\systems\` kommt. Updates dann mit `git pull`.
 
-Für die Entwicklung gilt: Die gebauten Compendien liegen in `packs/` (LevelDB). Wie sie aus den Quellen neu gebaut werden, steht unter [Mitwirken und Releases](Mitwirken-und-Releases).
+> [!NOTE]
+> Im Repository liegen nur die Compendium-Quellen (`packs-src/`), nicht die gebauten Compendien. Eine reine Git- oder ZIP-Installation hat deshalb zunächst **keine Compendien**. Entweder per Manifest-URL installieren (das Release enthält die gebauten Packs) oder lokal bauen: `npm install` und `npm run build`, Details unter [Mitwirken und Releases](Mitwirken-und-Releases).
 
 ## Updates
 
@@ -43,7 +44,7 @@ Für die Entwicklung gilt: Die gebauten Compendien liegen in `packs/` (LevelDB).
 3. Im Reiter *Spielsysteme* aktualisieren (Manifest-Installation) oder `git pull` ausführen.
 4. Welt starten und prüfen: Charaktere öffnen, eine Probe würfeln.
 
-Bei jedem Update können sich Datenmodelle ändern. Bestehende Charaktere werden nicht automatisch angepasst; falls etwas fehlt, hilft oft der [Umbau im Charaktergenerator](Charaktergenerator#bestehende-charaktere-umbauen).
+Bei jedem Update können sich Datenmodelle ändern. Bestehende Charaktere werden nicht automatisch angepasst. Geänderte Kompendiumseinträge übernimmt der [Kompendium-Abgleich](Kompendium-Abgleich); falls etwas fehlt, hilft außerdem der [Umbau im Charaktergenerator](Charaktergenerator#bestehende-charaktere-umbauen).
 
 ## Backup
 

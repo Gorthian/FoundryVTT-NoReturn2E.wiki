@@ -22,6 +22,8 @@ Umsetzung der Style-Skills und Kampfkünste (Corebook S. 173–191). Alle 55 Sty
 
 Die Dauer von Bonus-/Maluswürfeln (Doktor, Speisen, Getränke) läuft nicht automatisch ab; der Wert im Kampf-Reiter wird von Hand zurückgesetzt.
 
+Der **Hinweistext** eines Style-Skills lässt sich im Item-Bogen als Rich-Text bearbeiten (Formatierung, Listen) und erscheint unverändert auf der Chat-Karte.
+
 ## Split (zweite Persönlichkeit)
 
 Jeder Split-Skill schaltet eine weitere **Persönlichkeit** frei. Umschalten über **Einsetzen** am Item oder das Masken-Symbol im Style-Skill-Abschnitt; der Profilname ist editierbar, im Chat erscheint ein Hinweis.

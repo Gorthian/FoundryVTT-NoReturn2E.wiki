@@ -13,7 +13,16 @@ Ja. Das System enthält Spielwerte und Kurzfassungen mit Seitenverweisen, keine 
 v13 und v14, getestet mit 14.368.
 
 **Nach einem Update fehlt etwas an meinem Charakter.**
-Backup einspielen oder den Charakter über *Im Charaktergenerator umbauen* ([Charaktergenerator](Charaktergenerator)) anpassen. Bitte außerdem ein [Issue](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues) anlegen.
+Zuerst den [Kompendium-Abgleich](Kompendium-Abgleich) laufen lassen. Sonst Backup einspielen oder den Charakter über *Im Charaktergenerator umbauen* ([Charaktergenerator](Charaktergenerator)) anpassen. Bitte außerdem ein [Issue](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues) anlegen.
+
+**Nach einer Git-Installation sind die Compendien leer.**
+Im Repository liegen nur die Quellen. Per Manifest-URL installieren oder lokal mit `npm install` und `npm run build` bauen ([Mitwirken und Releases](Mitwirken-und-Releases)).
+
+**Beim Zuweisen einer Krankheit kommt „not a valid type“.**
+Das war ein Fehler in älteren Ständen (Typen Krankheit/Flora fehlten in `system.json`). Auf die aktuelle Version aktualisieren und die Welt neu laden.
+
+**Die Zeit läuft nicht mit / das Zeit-HUD fehlt.**
+Systemeinstellungen prüfen: *Automatischer Zeitverlauf* und *Zeit-HUD anzeigen*. Details: [Zeitsteuerung](Zeitsteuerung).
 
 **Reichweiten im Kampf stimmen nicht.**
 Die Szene braucht Raster 1 Feld = 1 m; neu angelegte Szenen bekommen das automatisch, ältere ggf. von Hand setzen.

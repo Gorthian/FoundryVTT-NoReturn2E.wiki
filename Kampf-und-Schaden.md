@@ -19,13 +19,21 @@ Der Kampf läuft über Chat-Karten mit Buttons. Die Reihenfolge entspricht dem R
    - panzerbrechend, Wucht gegen MK:A
    - Nicht-letal-Schaden, Strukturschaden
 
+### Schaden ohne Ziel
+
+Ist kein Ziel markiert, bietet die Angriffskarte **Schaden würfeln (ohne Ziel)** an (bei Mehrfachangriffen je Angriff). Die Schadenskarte kann den Schaden danach auf markierte oder ausgewählte Tokens anwenden und für sie den Widerstand würfeln.
+
+### Schaden über Zeit
+
+Effekte mit Schaden je Kampfrunde (zum Beispiel Brandschaden durch PSI-Apps) werden zu Beginn jeder neuen Runde automatisch angewandt, siehe [Zeitsteuerung](Zeitsteuerung).
+
 ## Körperzonen
 
 Jeder Charakter hat **11 Körperzonen** mit eigenen TP, Rüstung/MK und Schadensschwelle. Wundmalus, Bewusstlosigkeit, Regeneration und Blutpunkte werden daraus abgeleitet.
 
 ## Initiative
 
-Per **Reaktion** (Mexican Standoff). Ein Rundenwechsel setzt die Defensivaktionen zurück. Die Option *Automatische Regeneration* lässt Kämpfer mit Regeneration zu Beginn ihres Zuges regenerieren.
+Per **Reaktion** (Mexican Standoff). Ein Rundenwechsel setzt die Defensivaktionen zurück. Die Option *Automatische Regeneration* lässt Kämpfer mit Regeneration zu Beginn ihres Zuges regenerieren. Der Bogen zeigt Regeneration einheitlich als Geschwindigkeit und Pool (zum Beispiel „5/Runde · Pool 60/80“).
 
 ## Mehrfachangriff
 
@@ -37,4 +45,4 @@ Der Schadensdialog (`game.noreturn.manualDamageDialog`) erlaubt freie Schadensw�
 
 ## Nicht automatisiert
 
-Sperrfeuer, Verbluten, Taped-Ware-Defekte, CT-Verwandlung und Crafting-Dauer bleiben bewusst Spielleiterentscheidung. Weitere Lücken (andauernder Schaden, Sturzschaden, Unterstützende Aktion, Coup de Grace u. a.): [Bekannte Lücken](Bekannte-Luecken).
+Sperrfeuer, Verbluten, Taped-Ware-Defekte, CT-Verwandlung und Crafting-Dauer bleiben bewusst Spielleiterentscheidung. Weitere Lücken (Sturzschaden, Unterstützende Aktion, Coup de Grace u. a.): [Bekannte Lücken](Bekannte-Luecken).

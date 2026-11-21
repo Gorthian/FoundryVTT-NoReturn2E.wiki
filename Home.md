@@ -30,6 +30,8 @@ Das Wiki beschreibt, **was das System kann und wie man es bedient**. Die Regeln 
 |---|---|
 | [Proben und Würfelpool](Proben-und-Wuerfelpool) | Hazard-Di, Mindestwurf, Passen, Leiden |
 | [Kampf und Schaden](Kampf-und-Schaden) | Angriff, Verteidigung, Schaden, Widerstand, Initiative |
+| [Zeitsteuerung](Zeitsteuerung) | NoReturn-Kalender, Zeit-HUD, zeitliche Effekte, Rast |
+| [Zustände, Gefahren und Krankheiten](Zustaende-Gefahren-und-Krankheiten) | Token-Zustände, Umweltgefahren, Krankheiten, Flora |
 | [PSI](PSI) | Kräfte, Apps, Kraft sammeln, Fehlschlag |
 | [Style-Skills](Style-Skills) | Kampfkünste und Style-Skills, Split und Ringen |
 | [Fahrzeuge](Fahrzeuge) | Fahrzeug-Actor, Steuern, Crash, Fahrzeugschaden |
@@ -38,9 +40,10 @@ Das Wiki beschreibt, **was das System kann und wie man es bedient**. Die Regeln 
 
 | Seite | Inhalt |
 |---|---|
-| [Kompendien](Kompendien) | Die 16 Compendien im Überblick |
+| [Kompendien](Kompendien) | Die 19 Compendien im Überblick |
+| [Kompendium-Abgleich](Kompendium-Abgleich) | Items nach Updates aus dem Kompendium aktualisieren |
 | [Bekannte Lücken](Bekannte-Luecken) | Was (noch) nicht automatisiert ist, mit Links zu den Issues |
-| [Mitwirken und Releases](Mitwirken-und-Releases) | Compendien bauen, Release veröffentlichen, Fehler melden |
+| [Mitwirken und Releases](Mitwirken-und-Releases) | Compendien bauen (npm), Release veröffentlichen, Fehler melden |
 
 ## Links
 

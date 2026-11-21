@@ -9,7 +9,7 @@ Neue Fehler und Wünsche bitte als Issue melden.
 | Thema | Issue |
 |---|---|
 | Kampf: Unterstützende Aktion, Coup de Grace, Mehrfachangriff, Bewusstlosigkeit | [#25](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/25) |
-| Schadensfolgen: andauernder Schaden, Sturz, Medizin-Heilung | [#26](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/26) |
+| Schadensfolgen: Sturz, Medizin-Heilung, Flächeneffekte (Schaden über Zeit ist über die [Zeitsteuerung](Zeitsteuerung) teilweise umgesetzt) | [#26](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/26) |
 | Flächenwaffen, Sprengradius, Gatling | [#27](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/27) |
 | Fahrzeugkampf, vitale Stellen, Fahrzeug-Compendium | [#28](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/28) |
 | Alkohol und Getränke | [#29](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/29) |
@@ -22,14 +22,23 @@ Neue Fehler und Wünsche bitte als Issue melden.
 | PSI: Fehlschlag-Folgen, Resistenz, Haltung | [#36](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/36) |
 | Ausrüstung: Komfort, EMP, Gefährten, Hort, Kleinteile | [#37](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/37) |
 | Kreaturen-Compendium, Instinkt/Sturheit | [#38](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/38) |
-| Umweltgefahren und Krankheiten | [#39](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/39) |
 | Aikido: Stufenwirkungen | [#74](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/74) |
 | Parkour: Auto-Erfolg, Sprungschaden | [#62](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/62) |
 
 ## Technische Punkte
 
-- [#11](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/11): Compendien-Workflow (foundryvtt-cli, Build in CI)
+- [#98](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/98): PDF-Export des Charakterbogens (geplant)
 - [#15](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/15): Kleinere Best-Practice-Punkte
+
+## Seit der ersten Wiki-Fassung umgesetzt
+
+- Umweltgefahren, Krankheiten und Flora (#39): [Zustände, Gefahren und Krankheiten](Zustaende-Gefahren-und-Krankheiten)
+- Zeitliche Abläufe (Dauern, Heilung, Rast): [Zeitsteuerung](Zeitsteuerung)
+- Kompendien im Release bauen (#11), Schaden ohne Ziel (#94), Kompendium-Abgleich (#95)
+
+## Nur als Hinweistext hinterlegt
+
+Zeitbezogene Regeln, die von Situation, Kontakt oder Spielleiterentscheid abhängen (zum Beispiel Allergie, Solaris, Blenden, Kontrolle/Dominanz, Flächenschaden von Unwetter), erscheinen am Item als Text und laufen nicht automatisch.
 
 ## Bewusst Spielleiterentscheidung
 

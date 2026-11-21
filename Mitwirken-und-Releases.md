@@ -9,27 +9,30 @@ Bitte als [GitHub-Issue](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issue
 | Ordner | Inhalt |
 |---|---|
 | `noreturn.mjs` | Einstiegspunkt (Hooks, Einstellungen, `game.noreturn`) |
-| `module/` | Code: `documents/` (Actor, Item), `data/` (DataModels), `sheets/`, `dice/`, `apps/` (Charaktergenerator, Verlags-Import), `combat.mjs`, `psi.mjs`, `config.mjs` |
+| `module/` | Code: `documents/` (Actor, Item), `data/` (DataModels), `sheets/`, `dice/`, `apps/` (Charaktergenerator, Verlags-Import, Zeit-HUD), `combat.mjs`, `psi.mjs`, `status.mjs` (Zustände, Gefahren), `disease.mjs`, `time.mjs` (Kalender, Zeitsteuerung), `timed.mjs` (zeitliche Effekte), `sync.mjs` (Kompendium-Abgleich), `config.mjs` |
 | `templates/` | Handlebars-Vorlagen (Bögen, Chat-Karten, Dialoge) |
 | `lang/` | `de.json`, `en.json` (Deutsch ist Hauptsprache) |
 | `styles/` | `noreturn.css` |
-| `packs-src/` | Compendium-Quellen als JSON |
-| `packs/` | Gebaute LevelDB-Compendien |
-| `tools/` | Python-Quellen und Build-Skripte für die Compendien |
+| `packs-src/` | Compendium-Quellen als JSON (das wird gepflegt) |
+| `packs/` | Gebaute LevelDB-Compendien; **nicht im Repo**, entsteht beim Bauen (`.gitignore`) |
+| `tools/` | Build- und Prüfskripte; Python-Hilfsskripte (`tools/src`), gegenüber `packs-src` nicht mehr maßgeblich |
 
 ## Compendien neu bauen
 
-Die Inhalte liegen als Python-Quellen in `tools/src/`. **Foundry muss dafür geschlossen sein.**
+Im Repository liegen nur die Quellen (`packs-src/*.json`). Die LevelDB-Packs in `packs/` werden mit dem offiziellen `@foundryvtt/foundryvtt-cli` gebaut und sind nicht eingecheckt. Voraussetzung ist Node.js 20 oder neuer; Foundry sollte dabei geschlossen sein, falls das System dort installiert ist.
 
 ```
-tools\build-packs.cmd
+npm install              # einmalig
+npm run validate:packs   # prüft packs-src gegen die DataModels
+npm run build:packs      # schreibt packs/<name>
+npm run build            # beides nacheinander
 ```
 
-Das Skript erzeugt `packs-src/*.json` und schreibt daraus die LevelDB-Compendien mit der Node-Laufzeit, die Foundry mitbringt (kein eigenes Node.js nötig). Wer Compendien ändert, ändert die Quelle in `tools/src/`, baut neu und committet `packs-src/` und `packs/` mit.
+Unter Windows startet `tools\build-packs.cmd` dasselbe. Wer Compendien ändert, bearbeitet `packs-src/*.json` direkt und committet nur die JSON-Dateien, nie `packs/`. Die Python-Quellen in `tools/src` sind nicht mehr auf dem Stand der JSON-Dateien; ein Neuerzeugen kann neuere Einträge überschreiben.
 
 ## Continuous Integration
 
-Bei jedem Push auf `main` und jedem Pull Request prüft `ci.yml`: Pflichtfelder und Verweise in `system.json`, JavaScript-Syntax und ob sich `packs-src` zu LevelDB-Packs bauen lässt.
+Bei jedem Push auf `main` und jedem Pull Request prüft `ci.yml`: Pflichtfelder und Verweise in `system.json`, JavaScript-Syntax, ob `packs-src` zu den DataModels passt (`npm run validate:packs`) und ob sich die Packs bauen lassen.
 
 ## Release veröffentlichen
 
@@ -39,13 +42,13 @@ Foundry und The Forge installieren und aktualisieren das System über die Manife
 https://github.com/Gorthian/FoundryVTT-NoReturn2E/releases/latest/download/system.json
 ```
 
-**Mit dem Release-Workflow (Pull Request #91):**
+**Mit dem Release-Workflow:**
 
 1. Auf GitHub *Actions → Release → Run workflow*.
 2. Versionssprung (patch/minor/major) oder genaue Version wählen.
-3. Der Workflow zählt `version` in `system.json` hoch, baut Compendien und `noreturn.zip`, committet nach `main`, setzt den Tag `vX.Y.Z` und legt den Release mit `system.json` und ZIP an.
+3. Der Workflow prüft die Quellen, zählt `version` in `system.json` hoch, baut die Compendien aus `packs-src` und `noreturn.zip` (mit den gebauten Packs), committet nach `main`, setzt den Tag `vX.Y.Z` und legt den Release mit `system.json` und ZIP an.
 
-Alternativ löst auch das Pushen eines Tags `vX.Y.Z` den Build aus. Solange #91 nicht gemergt ist, gilt der bisherige Weg: *Releases → Draft a new release* mit einem Tag wie `v1.0.1` und veröffentlichen; der Workflow setzt dann `version` und `download` in `system.json` und hängt beide Dateien an.
+Alternativ löst auch das Pushen eines Tags `vX.Y.Z` den Build aus.
 
 Nach dem Release erscheint in Foundry bzw. The Forge unter *Spielsysteme* ein **Update**-Button.
 
