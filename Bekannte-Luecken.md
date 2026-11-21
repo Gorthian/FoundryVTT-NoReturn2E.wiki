@@ -22,6 +22,7 @@ Neue Fehler und Wünsche bitte als Issue melden.
 | PSI: Fehlschlag-Folgen, Resistenz, Haltung | [#36](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/36) |
 | Ausrüstung: Komfort, EMP, Gefährten, Hort, Kleinteile | [#37](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/37) |
 | Kreaturen-Compendium, Instinkt/Sturheit | [#38](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/38) |
+| Abweichungen bei Gefahren und Krankheiten: SMF-V-Beginn, Temperatur nur Kat. 1–3, fehlende Resistenzen bei Fress-Regen und Temperatur | [#113](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/113) |
 | Aikido: Stufenwirkungen | [#74](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/74) |
 | Parkour: Auto-Erfolg, Sprungschaden | [#62](https://github.com/Gorthian/FoundryVTT-NoReturn2E/issues/62) |
 
