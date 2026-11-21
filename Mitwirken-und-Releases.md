@@ -46,7 +46,13 @@ https://github.com/Gorthian/FoundryVTT-NoReturn2E/releases/latest/download/syste
 
 1. Auf GitHub *Actions → Release → Run workflow*.
 2. Versionssprung (patch/minor/major) oder genaue Version wählen.
-3. Der Workflow prüft die Quellen, zählt `version` in `system.json` hoch, baut die Compendien aus `packs-src` und `noreturn.zip` (mit den gebauten Packs), committet nach `main`, setzt den Tag `vX.Y.Z` und legt den Release mit `system.json` und ZIP an.
+3. Optional den Haken **dry_run** setzen: Dann wird nur gebaut und geprüft (das ZIP liegt als Artefakt am Lauf), ohne PR, Tag oder Release.
+
+Da `main` nur per Pull Request änderbar ist, legt der Workflow einen Branch `release/vX.Y.Z` mit der Versionsänderung in `system.json` an, öffnet einen PR und mergt ihn per Squash. Danach baut er die Compendien aus `packs-src` und `noreturn.zip`, setzt den Tag `vX.Y.Z` und legt den Release an.
+
+Verlangt die Branch-Regel von `main` Pflicht-Reviews oder -Checks, bricht der Lauf sauber ab: Der PR wird geschlossen, der Branch gelöscht, es entstehen weder Tag noch Release.
+
+Einmalig nötig: *Settings → Actions → General → Workflow permissions → „Allow GitHub Actions to create and approve pull requests“*.
 
 Alternativ löst auch das Pushen eines Tags `vX.Y.Z` den Build aus.
 
